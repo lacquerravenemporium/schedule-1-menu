@@ -1,0 +1,2 @@
+# runtime pins for schedule-1-menu (f9sv-9e84f6)
+# ysq9-227c
